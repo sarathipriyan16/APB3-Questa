@@ -1,0 +1,7 @@
+work/
+logs/
+coverage/
+transcript
+modelsim.ini
+*.wlf
+vsim_stacktrace.vstf
